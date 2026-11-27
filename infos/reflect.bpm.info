@@ -1,0 +1,13 @@
+name = "reflect"
+version = "1.0.0"
+arch = "amd64"
+type = "app"
+description = "A tiny standalone command that reflects text back to you."
+author = "Gregor"
+made_by = "a kid"
+license = "MIT"
+
+[provides]
+commands = ["reflect"]
+
+[dependencies]

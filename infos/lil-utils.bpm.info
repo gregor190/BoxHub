@@ -1,0 +1,13 @@
+name = "lil-utils"
+version = "1.0.0"
+arch = "amd64"
+type = "app"
+description = "A collection of small standalone command-line utilities."
+author = "Gregor"
+made_by = "a kid"
+license = "GPL-3.0-or-later"
+
+[provides]
+commands = ["bytecount", "linecount", "hexbyte", "nullcount"]
+
+[dependencies]

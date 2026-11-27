@@ -1,0 +1,13 @@
+name = "hexview"
+version = "1.0.0"
+arch = "amd64"
+type = "app"
+description = "A small command-line hexadecimal file viewer."
+author = "Gregor"
+made_by = "a kid"
+license = "GPL-3.0-or-later"
+
+[provides]
+commands = ["hexview"]
+
+[dependencies]

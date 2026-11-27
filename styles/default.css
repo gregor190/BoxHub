@@ -1,0 +1,40 @@
+.center-x {
+    
+    display: flex;
+    justify-content: center;
+}
+
+.term {
+    color: #00AA00;
+}
+
+.matrix {
+    color: #00FF41;
+}
+
+.neon-green {
+    color:  #33ff00;
+}
+
+.black {
+    background-color: #000000;
+    color: #00FF41;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.return {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+
+.horror {
+    color: #ff0033;
+    font-style: italic;
+}
